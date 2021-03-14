@@ -1,7 +1,7 @@
 # Running Gradle Builds
 
 # Android specific topics
-[configure build process](https://developer.android.com/studio/build)
+[configure build process](https://developer.android.com/studio/build)  
 **how android app is compiled**  
 **project, module and sourcesets**  
 look at figure 2 inside this link to understand project, module, sourceset  
